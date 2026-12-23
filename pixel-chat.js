@@ -1,7 +1,7 @@
 (function () {
   // After deploying the Worker, paste its URL here (e.g. https://pixelprotech-chat.lindokuhlerojasmabika.workers.dev)
   var WORKER_URL = "https://pixelprotech-chat.lindokuhlerojasmabika.workers.dev";
-  var WA = "https://wa.me/27651971461";
+  var WA = "https://wa.me/27640630575";
   var history = [];
   var busy = false;
 
