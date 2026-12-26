@@ -1,16 +1,27 @@
 /**
  * PixelProTech chat proxy — Cloudflare Worker
- * Keeps the OpenRouter key secret and streams replies back to the site.
+ * Keeps the AI keys secret and streams replies back to the site.
  *
  * Secrets / vars (set in Cloudflare, never in the website):
- *   OPENROUTER_API_KEY  (secret)
+ *   GEMINI_API_KEY      (secret, optional, tried first)
+ *   OPENROUTER_API_KEY  (secret, backup)
  *   ALLOWED_ORIGINS     comma list, e.g. https://pixelprotechsolutions.co.za,https://www.pixelprotechsolutions.co.za
- *   MODEL               optional, default below
  */
 
-const DEFAULT_MODEL = "google/gemini-2.0-flash-001";
 const MAX_MESSAGES = 8;
 const MAX_CHARS = 600;
+const FIRST_TOKEN_MS = 9000;
+
+const GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions";
+const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
+
+// Tried in order. A route is skipped when its key is not set.
+// Models get retired: when that happens, edit this list and redeploy.
+const ROUTES = [
+  { key: "GEMINI_API_KEY", url: GEMINI_URL, model: "gemini-3.5-flash-lite", extra: { reasoning_effort: "minimal" } },
+  { key: "OPENROUTER_API_KEY", url: OPENROUTER_URL, model: "nvidia/nemotron-3.5-super-vl:free", extra: { reasoning: { enabled: false } } },
+  { key: "OPENROUTER_API_KEY", url: OPENROUTER_URL, model: "google/gemma-4-31b-it:free", extra: { reasoning: { enabled: false } } },
+];
 
 const SYSTEM_PROMPT = `You are the website assistant for PixelProTech Solutions (Pty) Ltd, a registered South African field IT engineering company in Gauteng (Johannesburg, Pretoria, Midrand, Centurion, Sandton).
 
@@ -65,30 +76,80 @@ export default {
     if (!clean.length || clean[clean.length - 1].role !== "user")
       return new Response("Bad request", { status: 400, headers: c.headers });
 
-    const upstream = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+    const messages = [{ role: "system", content: SYSTEM_PROMPT }, ...clean];
+    const failures = [];
+
+    for (const route of ROUTES) {
+      if (!env[route.key]) { failures.push(route.model + ": no " + route.key); continue; }
+      try {
+        const stream = await open(route, env[route.key], messages, origin);
+        return new Response(stream, {
+          status: 200,
+          headers: { ...c.headers, "Content-Type": "text/event-stream", "Cache-Control": "no-store", "X-Accel-Buffering": "no" },
+        });
+      } catch (e) {
+        failures.push(route.model + ": " + e.message);
+      }
+    }
+
+    // Model names and status codes only, never keys. Visible in F12 > Network and in `wrangler tail`.
+    console.log("chat failed", failures.join(" | "));
+    return new Response(JSON.stringify({ error: "all models failed", failures }), {
+      status: 502,
+      headers: { ...c.headers, "Content-Type": "application/json" },
+    });
+  },
+};
+
+// Resolves only once the model has produced real text, so an empty or
+// error-only stream moves on to the next route instead of reaching the visitor.
+async function open(route, key, messages, origin) {
+  const abort = new AbortController();
+  const timer = setTimeout(() => abort.abort(), FIRST_TOKEN_MS);
+  try {
+    const res = await fetch(route.url, {
       method: "POST",
+      signal: abort.signal,
       headers: {
-        Authorization: "Bearer " + env.OPENROUTER_API_KEY,
+        Authorization: "Bearer " + key,
         "Content-Type": "application/json",
         "HTTP-Referer": origin,
         "X-Title": "PixelProTech Website Chat",
       },
-      body: JSON.stringify({
-        model: env.MODEL || DEFAULT_MODEL,
-        stream: true,
-        max_tokens: 350,
-        temperature: 0.3,
-        messages: [{ role: "system", content: SYSTEM_PROMPT }, ...clean],
-      }),
+      body: JSON.stringify({ model: route.model, stream: true, max_tokens: 1000, temperature: 0.3, messages, ...route.extra }),
     });
+    if (!res.ok || !res.body) throw new Error("HTTP " + res.status);
 
-    if (!upstream.ok || !upstream.body)
-      return new Response("Upstream error", { status: 502, headers: c.headers });
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    const held = [];
+    let text = "";
+    while (!hasContent(text)) {
+      const { done, value } = await reader.read();
+      if (done) throw new Error("empty reply");
+      held.push(value);
+      text += dec.decode(value, { stream: true });
+    }
 
-    // Pass the SSE stream straight through for instant first-token display.
-    return new Response(upstream.body, {
-      status: 200,
-      headers: { ...c.headers, "Content-Type": "text/event-stream", "Cache-Control": "no-store", "X-Accel-Buffering": "no" },
+    return new ReadableStream({
+      start(ctrl) { held.forEach((chunk) => ctrl.enqueue(chunk)); },
+      async pull(ctrl) {
+        const { done, value } = await reader.read();
+        if (done) ctrl.close(); else ctrl.enqueue(value);
+      },
+      cancel() { return reader.cancel(); },
     });
-  },
-};
+  } catch (e) {
+    abort.abort();
+    throw e;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function hasContent(sse) {
+  return sse.split("\n").slice(0, -1).some((line) => {
+    if (!line.startsWith("data:")) return false;
+    try { return !!JSON.parse(line.slice(5)).choices?.[0]?.delta?.content; } catch { return false; }
+  });
+}
