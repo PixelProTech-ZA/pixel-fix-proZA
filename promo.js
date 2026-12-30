@@ -18,7 +18,7 @@ fetch(new URL('apps.json',base)).then(r=>r.json()).then(apps=>{
  if(!apps.length)return;
  const host=document.createElement('div');document.body.append(host);
  const root=host.attachShadow({mode:'open'});
- root.innerHTML=`<style>${css}</style><aside class="c" aria-label="PixelProTech app"><a target="_blank" rel="noopener"><small>FROM PIXELPROTECH</small><b></b><p></p><span>Open app \u2192</span></a><button aria-label="Close and stop showing apps">\u00d7</button></aside>`;
+ root.innerHTML=`<style>${css}</style><aside class="c" aria-label="PixelProTech app"><a target="_blank" rel="noopener"><small>FROM PIXELPROTECH</small><b></b><p></p><span>Open app \u2192</span></a><a href="apps.html" style="margin-top:10px;text-decoration:underline">See all apps</a><button aria-label="Close and stop showing apps">\u00d7</button></aside>`;
  const $=s=>root.querySelector(s),card=$('.c');let timer,held=false;
  const hide=()=>{if(held)return void(timer=setTimeout(hide,3000));card.classList.remove('on')};
  const busy=()=>document.hidden||/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);

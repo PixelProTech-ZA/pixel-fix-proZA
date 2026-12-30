@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelProTech apps</title>
+<style>
+body{margin:0 auto;max-width:720px;padding:24px 16px;background:#12101c;color:#f2effa;font:16px/1.5 system-ui,sans-serif}
+a{display:block;color:inherit;text-decoration:none;padding:14px 0;border-bottom:1px solid #8b44ff55}
+b{color:#14dcb4}
+span{display:block;color:#b9b3cc}
+</style>
+<h1>Apps we built</h1>
+<main id="list">Loading…</main>
+<script>
+const list=document.getElementById('list');
+fetch('apps.json').then(r=>r.json()).then(apps=>{
+  list.textContent='';
+  for(const app of apps){
+    const a=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span');
+    a.href=app.url;b.textContent=app.name;s.textContent=app.text;
+    a.append(b,s);list.append(a);
+  }
+}).catch(()=>{list.textContent='The list did not load. Please refresh.'});
+</script>
+</html>
