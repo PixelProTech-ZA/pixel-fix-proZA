@@ -24,7 +24,7 @@ fetch(new URL('apps.json',base)).then(r=>r.json()).then(apps=>{
  const busy=()=>document.hidden||/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
  const show=()=>{const n=store.get('pptN');if(n>=MAX)return;
   if(busy())return void setTimeout(show,10000);
-  const app=apps[store.get('pptI')%apps.length];
+  let i=0;try{i=+(localStorage.pptI||Math.random()*999|0);localStorage.pptI=i+1}catch(e){}const app=apps[i%apps.length];
   $('b').textContent=app.name;$('p').textContent=app.text;$('a').href=app.url;
   card.classList.add('on');store.set('pptN',n+1);store.set('pptI',store.get('pptI')+1);
   timer=setTimeout(hide,SHOW*1000);setTimeout(show,GAP*1000)};

@@ -1,3 +1,16 @@
 [
- {"name":"Windows Academy","text":"Learn to fix Windows with short lessons and a tutor.","url":"https://pixelprotech-za.github.io/Windows-Academy/"}
+{"name":"Windows Academy","text":"Learn to fix Windows, step by step.","url":"https://pixelprotech-za.github.io/Windows-Academy/"},
+{"name":"CV Builder","text":"Build a job-ready CV, free.","url":"https://pixelprotech-za.github.io/pixelprotech-cv-builder/"},
+{"name":"Openway","text":"No matric? Find work and prepare for the interview.","url":"https://pixelprotech-za.github.io/Openway/"},
+{"name":"Digital Skills Academy","text":"Computer courses with quizzes and progress tracking.","url":"https://pixelprotech-za.github.io/pixelprotech-academy/"},
+{"name":"Typing Trainer","text":"Practise and improve your typing.","url":"https://pixelprotech-za.github.io/pixelprotech-typing-machine/"},
+{"name":"Computer Lab","text":"Practise computer skills in a virtual lab.","url":"https://pixelprotech-za.github.io/PIXELPROTECH-SKILLS/"},
+{"name":"Pixel Scan","text":"Check what needs attention in your digital life.","url":"https://pixelprotech-za.github.io/PIXEL-SCAN/"},
+{"name":"Pixel WiFi","text":"Understand your network and what to do next.","url":"https://pixelprotech-za.github.io/PIXEL-WiFi/"},
+{"name":"Device Rescue","text":"First aid for a device that seems dead.","url":"https://pixelprotech-za.github.io/PIXEL-RESCUE/"},
+{"name":"File Converter","text":"Convert PDF, Word, Excel and image files.","url":"https://pixelprotech-za.github.io/PixelProTech-File-Converter-v3./"},
+{"name":"Retail Key","text":"All your loyalty cards in one place.","url":"https://pixelprotech-za.github.io/retail-key/"},
+{"name":"Yap Book","text":"Let your documents read to you.","url":"https://pixelprotech-za.github.io/Yap-Book/"},
+{"name":"Free TV","text":"A directory of free streaming in South Africa.","url":"https://pixelprotech-za.github.io/pixelpro-free-tv/"},
+{"name":"Open Library","text":"Good books, fewer dead ends.","url":"https://pixelprotech-za.github.io/-PixelProTech-Solutions-Open-Library/"}
 ]
