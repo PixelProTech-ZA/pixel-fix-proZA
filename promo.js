@@ -1,6 +1,6 @@
 /* PixelProTech app spotlight. Add to any page: <script src="promo.js" defer></script> */
 (()=>{
-const FIRST=20, GAP=120, SHOW=15, MAX=3;   // seconds, seconds, seconds, cards per visit
+const FIRST=20, GAP=40, SHOW=15, MAX=99;   // seconds, seconds, seconds, cards per visit
 const base=new URL('.',document.currentScript.src);
 const store={get:k=>{try{return +sessionStorage[k]||0}catch(e){return 0}},set:(k,v)=>{try{sessionStorage[k]=v}catch(e){}}};
 if(store.get('pptOff'))return;

@@ -1,16 +1,407 @@
 [
-{"name":"Windows Academy","text":"Learn to fix Windows, step by step.","url":"https://pixelprotech-za.github.io/Windows-Academy/"},
-{"name":"CV Builder","text":"Build a job-ready CV, free.","url":"https://pixelprotech-za.github.io/pixelprotech-cv-builder/"},
-{"name":"Openway","text":"No matric? Find work and prepare for the interview.","url":"https://pixelprotech-za.github.io/Openway/"},
-{"name":"Digital Skills Academy","text":"Computer courses with quizzes and progress tracking.","url":"https://pixelprotech-za.github.io/pixelprotech-academy/"},
-{"name":"Typing Trainer","text":"Practise and improve your typing.","url":"https://pixelprotech-za.github.io/pixelprotech-typing-machine/"},
-{"name":"Computer Lab","text":"Practise computer skills in a virtual lab.","url":"https://pixelprotech-za.github.io/PIXELPROTECH-SKILLS/"},
-{"name":"Pixel Scan","text":"Check what needs attention in your digital life.","url":"https://pixelprotech-za.github.io/PIXEL-SCAN/"},
-{"name":"Pixel WiFi","text":"Understand your network and what to do next.","url":"https://pixelprotech-za.github.io/PIXEL-WiFi/"},
-{"name":"Device Rescue","text":"First aid for a device that seems dead.","url":"https://pixelprotech-za.github.io/PIXEL-RESCUE/"},
-{"name":"File Converter","text":"Convert PDF, Word, Excel and image files.","url":"https://pixelprotech-za.github.io/PixelProTech-File-Converter-v3./"},
-{"name":"Retail Key","text":"All your loyalty cards in one place.","url":"https://pixelprotech-za.github.io/retail-key/"},
-{"name":"Yap Book","text":"Let your documents read to you.","url":"https://pixelprotech-za.github.io/Yap-Book/"},
-{"name":"Free TV","text":"A directory of free streaming in South Africa.","url":"https://pixelprotech-za.github.io/pixelpro-free-tv/"},
-{"name":"Open Library","text":"Good books, fewer dead ends.","url":"https://pixelprotech-za.github.io/-PixelProTech-Solutions-Open-Library/"}
+ {
+  "name": "Windows Academy",
+  "text": "Learn to fix Windows, step by step.",
+  "url": "https://pixelprotech-za.github.io/Windows-Academy/"
+ },
+ {
+  "name": "CV Builder",
+  "text": "Build a job-ready CV, free.",
+  "url": "https://pixelprotech-za.github.io/pixelprotech-cv-builder/"
+ },
+ {
+  "name": "Openway",
+  "text": "No matric? Find work and prepare for the interview.",
+  "url": "https://pixelprotech-za.github.io/Openway/"
+ },
+ {
+  "name": "Digital Skills Academy",
+  "text": "Computer courses with quizzes and progress tracking.",
+  "url": "https://pixelprotech-za.github.io/pixelprotech-academy/"
+ },
+ {
+  "name": "Typing Trainer",
+  "text": "Practise and improve your typing.",
+  "url": "https://pixelprotech-za.github.io/pixelprotech-typing-machine/"
+ },
+ {
+  "name": "Computer Lab",
+  "text": "Practise computer skills in a virtual lab.",
+  "url": "https://pixelprotech-za.github.io/PIXELPROTECH-SKILLS/"
+ },
+ {
+  "name": "Pixel Scan",
+  "text": "Check what needs attention in your digital life.",
+  "url": "https://pixelprotech-za.github.io/PIXEL-SCAN/"
+ },
+ {
+  "name": "Pixel WiFi",
+  "text": "Understand your network and what to do next.",
+  "url": "https://pixelprotech-za.github.io/PIXEL-WiFi/"
+ },
+ {
+  "name": "Device Rescue",
+  "text": "First aid for a device that seems dead.",
+  "url": "https://pixelprotech-za.github.io/PIXEL-RESCUE/"
+ },
+ {
+  "name": "File Converter",
+  "text": "Convert PDF, Word, Excel and image files.",
+  "url": "https://pixelprotech-za.github.io/PixelProTech-File-Converter-v3./"
+ },
+ {
+  "name": "Retail Key",
+  "text": "All your loyalty cards in one place.",
+  "url": "https://pixelprotech-za.github.io/retail-key/"
+ },
+ {
+  "name": "Yap Book",
+  "text": "Let your documents read to you.",
+  "url": "https://pixelprotech-za.github.io/Yap-Book/"
+ },
+ {
+  "name": "Free TV",
+  "text": "A directory of free streaming in South Africa.",
+  "url": "https://pixelprotech-za.github.io/pixelpro-free-tv/"
+ },
+ {
+  "name": "Open Library",
+  "text": "Good books, fewer dead ends.",
+  "url": "https://pixelprotech-za.github.io/-PixelProTech-Solutions-Open-Library/"
+ },
+ {
+  "name": "JIMMY",
+  "text": "the clockwork office clerk",
+  "url": "https://pixelprotech-za.github.io/-JIMMY/"
+ },
+ {
+  "name": "Note HTML",
+  "text": " Pixel by PixelProTech",
+  "url": "https://pixelprotech-za.github.io/-Note-HTML-/"
+ },
+ {
+  "name": "Pixel Code",
+  "text": "SIGNAL BENCH",
+  "url": "https://pixelprotech-za.github.io/-Pixel-Code/"
+ },
+ {
+  "name": "Pixel Diagnose",
+  "text": "FIELD DIAGNOSTICS",
+  "url": "https://pixelprotech-za.github.io/-Pixel-Diagnose/"
+ },
+ {
+  "name": "Pixel HTML Learning",
+  "text": "Build it. See it. Understand it.  Pixel HTML Learning is where you stop reading about HTML and start working with it \u2014 write code, watch it render, break it on purpose, and fix it yourself.",
+  "url": "https://pixelprotech-za.github.io/-Pixel-HTML-Learning/"
+ },
+ {
+  "name": "PIXEL IMPRINT",
+  "text": "Capture  Paste or write. It is saved the moment it exists \u2014 there is nothing else to do.",
+  "url": "https://pixelprotech-za.github.io/-PIXEL-IMPRINT/"
+ },
+ {
+  "name": "PIXEL PACKET",
+  "text": "Where networks come from, how they really work, and how to deal with them when they don't. One packet, followed from the wire to the web, with every algorithm made visible. Nothing hidden behind a paywall or a jargon wall.",
+  "url": "https://pixelprotech-za.github.io/-PIXEL-PACKET/"
+ },
+ {
+  "name": "PIXEL SIGNAL POINT IT LOCK IT UNDERSTAND IT",
+  "text": " PIXEL SIGNAL POINT IT \u00b7 LOCK IT \u00b7 UNDERSTAND IT",
+  "url": "https://pixelprotech-za.github.io/-PIXEL-SIGNAL-POINT-IT-LOCK-IT-UNDERSTAND-IT/"
+ },
+ {
+  "name": "PIXEL WORLD OS by PixelProTech Solutions",
+  "text": "PIXEL WORLD OS",
+  "url": "https://pixelprotech-za.github.io/-PIXEL-WORLD-OS-by-PixelProTech-Solutions/"
+ },
+ {
+  "name": "PixelProTech Institution",
+  "text": "PixelProTech Solutions presents An institution you can carry in your pocket. Ten schools. One AI educator who teaches from the lesson in front of you. Tests that are marked honestly, and a record of what you can actually prove.",
+  "url": "https://pixelprotech-za.github.io/-PixelProTech-Institution/"
+ },
+ {
+  "name": "WORLD PIXEL",
+  "text": "GAUTENG NEAR ME",
+  "url": "https://pixelprotech-za.github.io/-WORLD-PIXEL/"
+ },
+ {
+  "name": "247 daywire",
+  "text": "247 DAYWIRE: independent news, entertainment and technology network for South Africa. Cloudflare Workers + D1 + Queues + R2.",
+  "url": "https://pixelprotech-za.github.io/247-daywire/"
+ },
+ {
+  "name": "ARCHIVE SWALLOW PixelProTech Solutions",
+  "text": "PIXEL ARCHIVE SWALLOW",
+  "url": "https://pixelprotech-za.github.io/ARCHIVE-SWALLOW-PixelProTech-Solutions/"
+ },
+ {
+  "name": "BRO WHAT",
+  "text": "Aggregate numbers only. No message text is stored.",
+  "url": "https://pixelprotech-za.github.io/BRO-WHAT-/"
+ },
+ {
+  "name": "Bulk Email Sender",
+  "text": "One message, many people \u2014 batched to fit safely inside your email app. Nothing is sent from this page. Every batch opens your own mail app, fully written, ready for you to review and hit send.",
+  "url": "https://pixelprotech-za.github.io/Bulk-Email-Sender/"
+ },
+ {
+  "name": "CHALK GIGGLES ACADEMY",
+  "text": "Learning without the classroom pressure",
+  "url": "https://pixelprotech-za.github.io/CHALK-GIGGLES-ACADEMY/"
+ },
+ {
+  "name": "Doctor Orison",
+  "text": "Understand \u00b7 Honour \u00b7 Cultivate \u00b7 Build",
+  "url": "https://pixelprotech-za.github.io/Doctor-Orison/"
+ },
+ {
+  "name": "Document Recovery Navigator",
+  "text": "Document Recovery Navigator",
+  "url": "https://pixelprotech-za.github.io/Document-Recovery-Navigator/"
+ },
+ {
+  "name": "globe cameras",
+  "text": "Explore legitimate public cameras from around the world on one geographic interface. Real feeds, honest status, no fake data.",
+  "url": "https://pixelprotech-za.github.io/globe-cameras/"
+ },
+ {
+  "name": "Good food. Good teaching. No kitchen fear.",
+  "text": "Mom Sindy guides you from choosing a meal to serving it. Pick a dish, prepare your ingredients, and cook one step at a time, with every step read aloud if your browser supports speech.",
+  "url": "https://pixelprotech-za.github.io/Good-food.-Good-teaching.-No-kitchen-fear./"
+ },
+ {
+  "name": "Hold any file up to the light.",
+  "text": "Drop a document anywhere, or tap the lantern button. It is read on this device and never uploaded.",
+  "url": "https://pixelprotech-za.github.io/Hold-any-file-up-to-the-light./"
+ },
+ {
+  "name": "Know Your Freedom South Africa",
+  "text": "Read the law. See the doubt. Find the door.",
+  "url": "https://pixelprotech-za.github.io/Know-Your-Freedom-South-Africa/"
+ },
+ {
+  "name": "Launch PixelFix Pro ZA v3.1 ULTRA",
+  "text": "Launch PixelFix Pro ZA v3.1 ULTRA",
+  "url": "https://pixelprotech-za.github.io/Launch-PixelFix-Pro-ZA-v3.1-ULTRA/"
+ },
+ {
+  "name": "LET IT BREATHE.",
+  "text": "A sharper approach to speaker recovery. Diagnose the blockage, apply a controlled method, then verify the sound \u2014 no blind blasting, no guesswork.",
+  "url": "https://pixelprotech-za.github.io/LET-IT-BREATHE./"
+ },
+ {
+  "name": "ON SITE BIOS",
+  "text": "Face the machine. Don\u2019t guess.",
+  "url": "https://pixelprotech-za.github.io/ON-SITE-BIOS/"
+ },
+ {
+  "name": "Onyx",
+  "text": "Browser",
+  "url": "https://pixelprotech-za.github.io/Onyx/"
+ },
+ {
+  "name": "OOPS ACADEMY",
+  "text": "Funny disasters. Clever kids. Real learning.",
+  "url": "https://pixelprotech-za.github.io/OOPS-ACADEMY/"
+ },
+ {
+  "name": "PIXEL APP PixelProTech Solutions",
+  "text": "Project ",
+  "url": "https://pixelprotech-za.github.io/PIXEL-APP-PixelProTech-Solutions-/"
+ },
+ {
+  "name": "PIXEL CALENDAR",
+  "text": "TIME IS DATA.",
+  "url": "https://pixelprotech-za.github.io/PIXEL-CALENDAR/"
+ },
+ {
+  "name": "Pixel Community Radar",
+  "text": "Community overview",
+  "url": "https://pixelprotech-za.github.io/Pixel-Community-Radar/"
+ },
+ {
+  "name": "Pixel Contacts",
+  "text": "Pixel Contacts",
+  "url": "https://pixelprotech-za.github.io/Pixel-Contacts/"
+ },
+ {
+  "name": "pixel core",
+  "text": "Pixel Core \u2014 AI-assisted technical support engine for PixelProTech Solutions.",
+  "url": "https://pixelprotech-za.github.io/pixel-core/"
+ },
+ {
+  "name": "Pixel Files",
+  "text": "Pixel Files",
+  "url": "https://pixelprotech-za.github.io/Pixel-Files/"
+ },
+ {
+  "name": "PIXEL FINISH",
+  "text": "Finish your own photos. On this device. Honestly.",
+  "url": "https://pixelprotech-za.github.io/PIXEL-FINISH/"
+ },
+ {
+  "name": "PIXEL GALLERY",
+  "text": "ORBIT SPECTRUM STRATA LAB",
+  "url": "https://pixelprotech-za.github.io/PIXEL-GALLERY/"
+ },
+ {
+  "name": "Pixel Invoice Pro",
+  "text": "Business & Invoicing Academy",
+  "url": "https://pixelprotech-za.github.io/Pixel-Invoice-Pro/"
+ },
+ {
+  "name": "Pixel Link",
+  "text": "Pixel Link",
+  "url": "https://pixelprotech-za.github.io/Pixel-Link/"
+ },
+ {
+  "name": "pixel office",
+  "text": "pixel-office",
+  "url": "https://pixelprotech-za.github.io/pixel-office/"
+ },
+ {
+  "name": "PIXEL OFFICE HR by PixelProTech",
+  "text": "PIXEL OFFICE HR by PixelProTech",
+  "url": "https://pixelprotech-za.github.io/PIXEL-OFFICE-HR-by-PixelProTech/"
+ },
+ {
+  "name": "PIXEL PROTECT v1",
+  "text": "PIXEL PROTECT v1",
+  "url": "https://pixelprotech-za.github.io/PIXEL-PROTECT-v1/"
+ },
+ {
+  "name": "Pixel SignalForge",
+  "text": "ixelProTech Solutions \u00b7 Field Diagnostics",
+  "url": "https://pixelprotech-za.github.io/Pixel-SignalForge/"
+ },
+ {
+  "name": "pixel vault",
+  "text": "Local-first idea, code, and knowledge vault. Built by PixelProTech Solutions.",
+  "url": "https://pixelprotech-za.github.io/pixel-vault/"
+ },
+ {
+  "name": "Pixel Wake OS",
+  "text": "Pixel Wake OS",
+  "url": "https://pixelprotech-za.github.io/Pixel-Wake-OS/"
+ },
+ {
+  "name": "PIXEL WAREHOUSE PRO",
+  "text": "Receive Inventory Smarter.",
+  "url": "https://pixelprotech-za.github.io/PIXEL-WAREHOUSE-PRO/"
+ },
+ {
+  "name": "PIXEL WEATHER",
+  "text": "PIXEL WEATHER by PixelProTech Solutions (Pty) Ltd",
+  "url": "https://pixelprotech-za.github.io/PIXEL-WEATHER/"
+ },
+ {
+  "name": "PIXELITH",
+  "text": "The Image Chamber",
+  "url": "https://pixelprotech-za.github.io/PIXELITH/"
+ },
+ {
+  "name": "pixelpro auto desk",
+  "text": "PixelPro Auto Desk: independent vehicle broker showroom and referral and commission desk, by PixelProTech Solutions.",
+  "url": "https://pixelprotech-za.github.io/pixelpro-auto-desk/"
+ },
+ {
+  "name": "PIXELPRO SCREEN RECORDER",
+  "text": "CAPTURE. EXPLAIN. RESOLVE.",
+  "url": "https://pixelprotech-za.github.io/PIXELPRO-SCREEN-RECORDER/"
+ },
+ {
+  "name": "pixelprotech diagnostic",
+  "text": "pixelprotech-diagnostic",
+  "url": "https://pixelprotech-za.github.io/pixelprotech-diagnostic/"
+ },
+ {
+  "name": "PixelProTech Dictionary",
+  "text": "The rare part of IT",
+  "url": "https://pixelprotech-za.github.io/PixelProTech-Dictionary/"
+ },
+ {
+  "name": "PixelProTech DriveManager",
+  "text": "USB & drive management tool \u2014 detect, rename, clean, format & eject removable drives. Built by PixelProTech Solutions, Gauteng \ud83c\uddff\ud83c\udde6",
+  "url": "https://pixelprotech-za.github.io/PixelProTech-DriveManager/"
+ },
+ {
+  "name": "PixelProTech Gatekeeper",
+  "text": "Employees must be enrolled first (Security console, Enrol employee). Spoken-code entry is not connected; the keypad is the input method.",
+  "url": "https://pixelprotech-za.github.io/PixelProTech-Gatekeeper/"
+ },
+ {
+  "name": "PIXELPROTECH MOBILE ACADEMY PRO",
+  "text": "Learn. Diagnose. Repair.  Professional smartphone technician training from beginner to master level.",
+  "url": "https://pixelprotech-za.github.io/PIXELPROTECH-MOBILE-ACADEMY-PRO/"
+ },
+ {
+  "name": "pixelprotech os",
+  "text": "Browser-native operating environment built by PixelProTech Solutions \u2014 Pixel Core, window manager, and honest-capability apps (Time, Calculator, Camera, Recorder, Files, Terminal, Network, Settings, Diagnostics).",
+  "url": "https://pixelprotech-za.github.io/pixelprotech-os/"
+ },
+ {
+  "name": "pixelprotech remote assistant",
+  "text": "pixelprotech-remote-assistant",
+  "url": "https://pixelprotech-za.github.io/pixelprotech-remote-assistant/"
+ },
+ {
+  "name": "PixelProTech Solutions Smart Storage Management Mobile Maintenance",
+  "text": "PixelProTech Solutions Smart Storage Management & Mobile Maintenance",
+  "url": "https://pixelprotech-za.github.io/PixelProTech-Solutions-Smart-Storage-Management-Mobile-Maintenance/"
+ },
+ {
+  "name": "PixelProTech Solutions Workflow Studio",
+  "text": "Workflows",
+  "url": "https://pixelprotech-za.github.io/PixelProTech-Solutions-Workflow-Studio/"
+ },
+ {
+  "name": "pixelprotech technician os",
+  "text": "PixelProTech Technician OS 2026 \u2014 All-in-one repair management, AI diagnostics, training academy & tech quiz platform for South African technicians.",
+  "url": "https://pixelprotech-za.github.io/pixelprotech-technician-os/"
+ },
+ {
+  "name": "PixelViewPro",
+  "text": "PixelViewPro",
+  "url": "https://pixelprotech-za.github.io/PixelViewPro/"
+ },
+ {
+  "name": "PIXORA PULSE",
+  "text": "YOUR PICTURE. YOUR SOUND. IT MOVES.",
+  "url": "https://pixelprotech-za.github.io/PIXORA-PULSE/"
+ },
+ {
+  "name": "PIXORA STUDIO",
+  "text": "Your image. Your command.",
+  "url": "https://pixelprotech-za.github.io/PIXORA-STUDIO/"
+ },
+ {
+  "name": "PX PixelProTech Technical Problem Solver",
+  "text": "tps",
+  "url": "https://pixelprotech-za.github.io/PX-PixelProTech-Technical-Problem-Solver/"
+ },
+ {
+  "name": "Save it. Keep it. Find it.",
+  "text": "Save it. Keep it. Find it.",
+  "url": "https://pixelprotech-za.github.io/Save-it.-Keep-it.-Find-it./"
+ },
+ {
+  "name": "STATUS STUDIO",
+  "text": "STATUS STUDIO",
+  "url": "https://pixelprotech-za.github.io/STATUS-STUDIO/"
+ },
+ {
+  "name": "Technician Sign In",
+  "text": "Technician",
+  "url": "https://pixelprotech-za.github.io/Technician-Sign-In/"
+ },
+ {
+  "name": "Ugubhela Simon",
+  "text": "Fast fixes. Even with no signal.",
+  "url": "https://pixelprotech-za.github.io/Ugubhela-Simon/"
+ },
+ {
+  "name": "Vacancy Truth Engine PixelProTech Solutions",
+  "text": "Evidence and apply",
+  "url": "https://pixelprotech-za.github.io/Vacancy-Truth-Engine-PixelProTech-Solutions/"
+ }
 ]
