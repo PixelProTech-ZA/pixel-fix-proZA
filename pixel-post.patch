@@ -1,0 +1,42 @@
+diff --git a/inbox.js b/inbox.js
+index 03df580..b2720d5 100644
+--- a/inbox.js
++++ b/inbox.js
+@@ -42,8 +42,8 @@ function render(alerts) {
+     if (m.alert === 'failed') card.append(el('p', 'The email alert for this one failed.', 'status bad'));
+ 
+     const row = el('div', '', 'row');
+-    const answer = el('a', 'Reply by email', 'ghost');
+-    answer.href = 'mailto:' + encodeURIComponent(m.email).replace('%40', '@') + '?subject=' + encodeURIComponent('Your message to PixelProTech');
++    const answer = el('a', m.email.includes('@') ? 'Reply by email' : 'Call back', 'ghost');
++    answer.href = m.email.includes('@') ? 'mailto:' + encodeURIComponent(m.email).replace('%40', '@') + '?subject=' + encodeURIComponent('Your message to PixelProTech') : 'tel:' + m.email.replace(/[^0-9+]/g, '');
+     const done = el('button', m.status === 'new' ? 'Mark done' : 'Mark as waiting', 'ghost');
+     done.type = 'button';
+     done.onclick = () => change(m.id, { method: 'PATCH', body: JSON.stringify({ status: m.status === 'new' ? 'done' : 'new' }) });
+diff --git a/worker.js b/worker.js
+index 8a7844c..fe3419c 100644
+--- a/worker.js
++++ b/worker.js
+@@ -27,7 +27,7 @@ export default {
+ 
+       if (url.pathname === '/api/messages' && request.method === 'POST') {
+         const raw = await request.text();
+-        if (raw.length > 12000) return reply({ error: 'That message is too long.' }, 413);
++        if (raw.length > 20000) return reply({ error: 'That message is too long.' }, 413);
+         let b;
+         try { b = JSON.parse(raw); } catch { return reply({ error: 'Bad request.' }, 400); }
+         if (!b || typeof b !== 'object') return reply({ error: 'Bad request.' }, 400);
+@@ -35,9 +35,11 @@ export default {
+         // Bot trap: people never see the "website" field.
+         if (b.website) return reply({ ok: true });
+ 
+-        const name = clean(b.name, 80), email = clean(b.email, 120), body = clean(b.message, 2000);
++        const name = clean(b.name, 80), email = clean(b.email, 120), body = clean(b.message, 6000);
+         if (!name) return reply({ error: 'Please add your name.' }, 400);
+-        if (!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email)) return reply({ error: 'Please check your email address.' }, 400);
++        const isEmail = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email);
++        const isPhone = /^[0-9+ ()-]+$/.test(email) && email.replace(/\D/g, '').length >= 9;
++        if (!isEmail && !isPhone) return reply({ error: 'Please check your email address or phone number.' }, 400);
+         if (body.length < 2) return reply({ error: 'Please write a message.' }, 400);
+ 
+         if (await tooMany(env, 'send:' + ip, 5, HOUR)) return reply({ error: 'Too many messages. Try again in an hour.' }, 429);
